@@ -1,0 +1,8 @@
+{
+  "name": "Kang Da-young Portfolio",
+  "description": "데이터로 증명하는 기획자 강다영 포트폴리오. 공공 AX, 교육 플랫폼, B2B SaaS 기획 및 데이터 분석 프로젝트.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
